@@ -14,7 +14,7 @@ df['Price'] = data.target
 # Dataset shape
 print(df.shape)
 
-# First 5 rows>>>>>>>>>>>>>>
+# First 5 rows>>>>>>>>>>>>>
 print(df.head())
 
 # Statistical summary
